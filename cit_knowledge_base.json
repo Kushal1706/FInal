@@ -1,0 +1,1328 @@
+{
+  "institution_info": {
+    "name": "Cambridge Institute of Technology (CIT-Tech)",
+    "established": 2007,
+    "location": "K.R. Puram, Bangalore, Karnataka",
+    "campus_area": "16 acres",
+    "affiliation": "Visvesvaraya Technological University (VTU)",
+    "accreditation": "A+ NAAC accredited",
+    "type": "Private Engineering Institute",
+    "website": "https://engg.cambridge.edu.in/"
+  },
+  "programs": {
+    "undergraduate": [
+      {
+        "program": "BE Computer Science & Engineering",
+        "duration": "4 years",
+        "fee_range": "6-20 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ],
+        "specializations": [
+          "Core CSE",
+          "AI & ML",
+          "Data Science",
+          "IoT & Cyber Security with Blockchain"
+        ]
+      },
+      {
+        "program": "BE Information Science & Engineering",
+        "duration": "4 years",
+        "fee_range": "6-20 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ]
+      },
+      {
+        "program": "BE Electronics & Communication Engineering",
+        "duration": "4 years",
+        "fee_range": "6-20 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ]
+      },
+      {
+        "program": "BE Mechanical Engineering",
+        "duration": "4 years",
+        "fee_range": "6-20 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ]
+      },
+      {
+        "program": "BE Civil Engineering",
+        "duration": "4 years",
+        "fee_range": "6-20 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ]
+      },
+      {
+        "program": "BE Electrical & Electronics Engineering",
+        "duration": "4 years",
+        "fee_range": "6-20 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ]
+      },
+      {
+        "program": "BE Artificial Intelligence & Machine Learning",
+        "duration": "4 years",
+        "fee_range": "5.5 Lakhs",
+        "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+        "entrance_exams": [
+          "KCET",
+          "COMEDK UGET"
+        ]
+      }
+    ],
+    "postgraduate": [
+      {
+        "program": "MBA",
+        "duration": "2 years",
+        "specializations": [
+          "Finance",
+          "Human Resources",
+          "Marketing"
+        ],
+        "entrance_exams": [
+          "MAT",
+          "CMAT",
+          "KMAT"
+        ],
+        "eligibility": "Graduation with 50% aggregate"
+      },
+      {
+        "program": "MCA",
+        "duration": "2 years",
+        "fee": "4.5 Lakhs",
+        "entrance_exams": [
+          "KMAT",
+          "Karnataka PGCET"
+        ],
+        "eligibility": "Graduation with 50% aggregate"
+      },
+      {
+        "program": "M.Tech Computer Science & Engineering",
+        "duration": "2 years",
+        "entrance_exams": [
+          "GATE",
+          "Karnataka PGCET"
+        ],
+        "eligibility": "BE/B.Tech with 50% aggregate"
+      },
+      {
+        "program": "M.Tech VLSI Design & Embedded Systems",
+        "duration": "2 years",
+        "entrance_exams": [
+          "GATE",
+          "Karnataka PGCET"
+        ],
+        "eligibility": "BE/B.Tech with 50% aggregate"
+      }
+    ]
+  },
+  "placements": {
+    "statistics_2024": {
+      "highest_international_package": "30 LPA",
+      "highest_domestic_package": "53.5 LPA",
+      "average_package": "7.2 LPA",
+      "placement_percentage": "100%",
+      "companies_participated": "200+",
+      "individual_offers": "500+",
+      "multiple_offers": "790+",
+      "students_placed_ug": 557,
+      "students_placed_pg": 106,
+      "median_salary_ug": "7.20 LPA",
+      "median_salary_pg": "6.09 LPA"
+    },
+    "top_recruiters": [
+      "Amazon",
+      "TCS",
+      "Wipro",
+      "Infosys",
+      "Capgemini",
+      "IBM",
+      "Accenture",
+      "Cognizant",
+      "HCL",
+      "Adobe",
+      "Coforge",
+      "NTT Data",
+      "Mphasis",
+      "Samsung",
+      "Intel",
+      "Microsoft",
+      "Qualcomm",
+      "AMD"
+    ],
+    "placement_cell_services": [
+      "Career counseling and guidance",
+      "Workshops and training on soft skills",
+      "Industry interactions and expert sessions",
+      "Mock interviews and resume building",
+      "Placement training from 6th/7th semester",
+      "Internship coordination with companies"
+    ]
+  },
+  "infrastructure": {
+    "campus_details": {
+      "total_area": "16 acres",
+      "location_description": "Verdant campus overlooking Krishnarajapuram, 200m off Old Madras Road",
+      "accessibility": "Well-connected to all important areas of Bangalore"
+    },
+    "academic_facilities": [
+      {
+        "facility": "Library & Information Center",
+        "area": "25,000 sq ft",
+        "books": "29,976+ books",
+        "features": [
+          "E-journals",
+          "Digital resources",
+          "Project reports",
+          "Study spaces"
+        ]
+      },
+      {
+        "facility": "Auditorium",
+        "capacity": "1,000 seating",
+        "features": [
+          "Air-conditioned",
+          "Modern sound system",
+          "LCD projectors"
+        ]
+      },
+      {
+        "facility": "Classrooms",
+        "features": [
+          "LCD projectors",
+          "Smart boards",
+          "Air-conditioned",
+          "Modern furniture"
+        ]
+      },
+      {
+        "facility": "Laboratories",
+        "categories": [
+          "Computer Labs",
+          "EOS Lab",
+          "SEED Lab",
+          "Advanced Research Labs"
+        ]
+      }
+    ],
+    "hostels": {
+      "boys_hostel": {
+        "capacity": 250,
+        "current_residents": 126,
+        "facilities": [
+          "Wi-Fi",
+          "Hot water",
+          "Washing machines",
+          "Lift",
+          "24/7 security"
+        ]
+      },
+      "girls_hostel": {
+        "capacity": 200,
+        "current_residents": 153,
+        "facilities": [
+          "Wi-Fi",
+          "Hot water",
+          "Washing machines",
+          "Lift",
+          "24/7 security"
+        ]
+      }
+    },
+    "sports_facilities": [
+      "Badminton Court",
+      "Basketball Court",
+      "Cricket Ground",
+      "Football Ground",
+      "Hockey Ground",
+      "Indoor Gymnasium",
+      "Swimming Pool",
+      "Table Tennis",
+      "Tennis Court",
+      "Volleyball Court",
+      "Running/Jogging Track"
+    ],
+    "other_facilities": [
+      "Wi-Fi Campus",
+      "Cafeteria",
+      "Medical Center",
+      "Transportation",
+      "Convenience Store",
+      "Seminar Halls",
+      "Conference Rooms"
+    ]
+  },
+  "research_centers": [
+    {
+      "name": "Sir C.V.Raman Centre for Research",
+      "department": "Computer Science",
+      "focus_areas": [
+        "AI/ML",
+        "Data Analytics",
+        "Cyber Security"
+      ]
+    },
+    {
+      "name": "C. Bose Centre for Research",
+      "department": "Electronics and Communication",
+      "focus_areas": [
+        "VLSI Design",
+        "Embedded Systems",
+        "Signal Processing"
+      ]
+    },
+    {
+      "name": "Abdul Kalam Centre for Research",
+      "department": "Mechanical Engineering",
+      "focus_areas": [
+        "Robotics",
+        "Manufacturing",
+        "Thermal Engineering"
+      ]
+    },
+    {
+      "name": "Roddam Narasimha Research Centre",
+      "department": "Physics",
+      "focus_areas": [
+        "Applied Physics",
+        "Materials Science"
+      ]
+    },
+    {
+      "name": "Bharata Ratna Prof. C N R Rao Centre",
+      "department": "Chemistry",
+      "focus_areas": [
+        "Materials Chemistry",
+        "Nanotechnology"
+      ]
+    },
+    {
+      "name": "Shakuntala Devi Centre for Research",
+      "department": "Mathematics",
+      "focus_areas": [
+        "Applied Mathematics",
+        "Computational Methods"
+      ]
+    }
+  ],
+  "advanced_labs": [
+    {
+      "name": "Cyber Physical Systems Lab",
+      "equipment": [
+        "IoT devices",
+        "Sensor networks",
+        "Real-time systems"
+      ]
+    },
+    {
+      "name": "Data & Video Analytics Lab",
+      "equipment": [
+        "High-performance servers",
+        "GPU clusters",
+        "Analytics software"
+      ]
+    },
+    {
+      "name": "Robotics & Associated Technologies Lab",
+      "equipment": [
+        "Industrial robots",
+        "Humanoid robots",
+        "Vision systems"
+      ]
+    },
+    {
+      "name": "Computational Mechanics Lab",
+      "equipment": [
+        "CAD/CAM systems",
+        "Simulation software",
+        "Testing equipment"
+      ]
+    },
+    {
+      "name": "Blockchain Lab",
+      "equipment": [
+        "Mining rigs",
+        "Distributed systems",
+        "Cryptography tools"
+      ]
+    },
+    {
+      "name": "Cyber Security & Digital Forensics Lab",
+      "equipment": [
+        "Network security tools",
+        "Forensics software",
+        "Penetration testing tools"
+      ]
+    },
+    {
+      "name": "Drone Technology Lab",
+      "equipment": [
+        "Various drone models",
+        "Flight simulators",
+        "Control systems"
+      ]
+    },
+    {
+      "name": "Manufacturing Industrial IoT Lab",
+      "equipment": [
+        "Smart manufacturing systems",
+        "IoT sensors",
+        "Automation tools"
+      ]
+    }
+  ],
+  "events_festivals": [
+    {
+      "name": "Chiguru",
+      "type": "Annual Engineering Intercollegiate Cultural Fest",
+      "edition": "10th edition",
+      "participation": "50+ engineering colleges",
+      "visitors": "15,000+",
+      "events": "56+ cultural events",
+      "celebrities": "100+ appearances"
+    },
+    {
+      "name": "Pinnacle",
+      "type": "MBA Annual Intercollegiate Management Fest",
+      "focus": [
+        "Management activities",
+        "Case studies",
+        "Business competitions"
+      ]
+    },
+    {
+      "name": "Intuit",
+      "type": "Technical Annual Fest",
+      "focus": [
+        "Project exhibitions",
+        "Technical presentations",
+        "Innovation showcase"
+      ]
+    },
+    {
+      "name": "Science Champs",
+      "type": "Annual Science Event",
+      "participants": [
+        "10th standard students",
+        "2nd PU students"
+      ],
+      "prize": "Educational tour to NASA"
+    }
+  ],
+  "clubs_societies": [
+    {
+      "department": "Computer Science",
+      "clubs": [
+        "Coding Club",
+        "AI/ML Society",
+        "Cyber Security Club"
+      ]
+    },
+    {
+      "department": "Electronics & Communication",
+      "clubs": [
+        "Embedded Bee",
+        "VLSI Club",
+        "Signal Processing Society"
+      ]
+    },
+    {
+      "department": "Information Science",
+      "clubs": [
+        "FIESTA",
+        "ISTE Chapter",
+        "International Learning Center"
+      ]
+    },
+    {
+      "department": "Mechanical",
+      "clubs": [
+        "Robotics Club",
+        "Automobile Club",
+        "Manufacturing Society"
+      ]
+    },
+    {
+      "general": [
+        "Cultural Club",
+        "Sports Club",
+        "Photography Club",
+        "Literary Society"
+      ]
+    }
+  ],
+  "admission_process": {
+    "application_process": [
+      "Visit official website: https://engg.cambridge.edu.in/",
+      "Click on 'Enquire Now' or 'Apply Now'",
+      "Fill registration details and generate login credentials",
+      "Complete application form with required information",
+      "Upload necessary documents",
+      "Pay application fee (Rs. 1,600)",
+      "Submit application form"
+    ],
+    "required_documents": [
+      "10th standard marks card",
+      "12th standard marks card",
+      "KCET/COMEDK score card",
+      "Transfer certificate",
+      "Conduct certificate",
+      "Caste certificate (if applicable)",
+      "Income certificate (for fee concession)",
+      "Passport size photographs"
+    ],
+    "counseling_process": [
+      "Merit list publication",
+      "Counseling participation",
+      "Seat allotment",
+      "Document verification",
+      "Fee payment",
+      "Final admission confirmation"
+    ],
+    "management_quota": {
+      "available_for": [
+        "Karnataka students",
+        "Non-Karnataka students",
+        "SAARC students",
+        "Foreign students"
+      ],
+      "selection_criteria": "Academic merit",
+      "process": [
+        "Contact Admissions Department",
+        "Meet Admission Counselor",
+        "Fee details sharing",
+        "Application submission"
+      ]
+    }
+  },
+  "faculty_research": {
+    "research_publications": [
+      {
+        "title": "An approach for solving fuzzy sequencing problems with trapezoidal fuzzy numbers",
+        "journal": "Journal of Critical Review",
+        "year": 2020
+      },
+      {
+        "title": "A Survey on Techniques to Detect Malicious Activities on Web",
+        "journal": "International Journal of Advanced Computer Science and Applications",
+        "year": 2019
+      },
+      {
+        "title": "Intelligent Traffic Tracking System Using Wi-Fi",
+        "journal": "IJSRD",
+        "year": 2021
+      },
+      {
+        "title": "Emission monitoring system using IOT",
+        "journal": "Dogo Rangsang Research Journal",
+        "year": 2020
+      }
+    ],
+    "research_focus_areas": [
+      "Artificial Intelligence and Machine Learning",
+      "Internet of Things (IoT)",
+      "Cyber Security and Digital Forensics",
+      "Robotics and Automation",
+      "VLSI Design and Embedded Systems",
+      "Renewable Energy Systems",
+      "Data Analytics and Big Data",
+      "Blockchain Technology"
+    ]
+  }
+  ,
+  "cambridge_group_of_institutions": {
+    "group_overview": {
+      "parent_trust": "Umesh Education Trust",
+      "established": "Four decades ago",
+      "total_campuses": 2,
+      "website": "https://www.cambridge.edu.in",
+      "location": "Karnataka, India",
+      "total_faculty_strength": "Approximately 233 faculty members across both campuses"
+    },
+    "campuses": [
+      {
+        "campus_name": "CIT Main Campus",
+        "institution_info": {
+          "name": "Cambridge Institute of Technology (CIT-Tech)",
+          "established": 2007,
+          "location": "K.R. Puram, Bangalore, Karnataka",
+          "campus_area": "16 acres",
+          "affiliation": "Visvesvaraya Technological University (VTU)",
+          "accreditation": "A+ NAAC accredited",
+          "type": "Private Engineering Institute",
+          "website": "https://engg.cambridge.edu.in/",
+          "iso_certification": "ISO 9001:2015",
+          "ugc_recognition": "2(f) certified",
+          "nba_accreditation": "All UG courses accredited",
+          "nirf_ranking": "Band 101-150 (Innovation)",
+          "autonomous_status": "Yes (since 2023)"
+        },
+        "faculty_information": {
+          "total_faculty": 200,
+          "faculty_rating": "4.5/5 (based on 259 verified reviews)",
+          "faculty_student_ratio": "1:25 to 1:40",
+          "qualification_distribution": {
+            "phd_holders": "32+ faculty members",
+            "mtech_holders": "150+ faculty members",
+            "minimum_qualification": "Master's degree mandatory",
+            "experience_range": "3-20+ years"
+          },
+          "departments": {
+            "computer_science_engineering": {
+              "total_faculty": "18-20",
+              "phd_holders": "3-4",
+              "head_of_department": {
+                "name": "Dr. Shreekanth M Prabhu",
+                "designation": "Professor and Head",
+                "email": "hod.cse@cambridge.edu.in"
+              },
+              "research_faculty": [
+                {
+                  "name": "Dr. Josephine Prem Kumar",
+                  "designation": "Professor",
+                  "department": "CSE",
+                  "research_areas": "Computer Science Engineering"
+                },
+                {
+                  "name": "Sudhakar S",
+                  "designation": "Associate Professor",
+                  "department": "CSE"
+                },
+                {
+                  "name": "Geetha P",
+                  "designation": "Associate Professor",
+                  "department": "CSE"
+                },
+                {
+                  "name": "Dr. Varalatchoumy",
+                  "designation": "Associate Professor",
+                  "department": "CSE"
+                },
+                {
+                  "name": "Jayanthi M G",
+                  "designation": "Associate Professor",
+                  "department": "CSE"
+                },
+                {
+                  "name": "J Vimala Devi",
+                  "designation": "Associate Professor",
+                  "department": "CSE"
+                }
+              ],
+              "regular_faculty": [
+                {
+                  "name": "Dr. Rajani K C",
+                  "qualification": "Ph.D.",
+                  "specialization": "Mobile Adhoc Networks"
+                },
+                {
+                  "name": "Dr. Buddesab",
+                  "qualification": "Ph.D.",
+                  "specialization": "Cloud Computing and WSN"
+                },
+                {
+                  "name": "Dr. Sandeep Kumar",
+                  "qualification": "Ph.D.",
+                  "specialization": "Computer Science Engineering"
+                },
+                {
+                  "name": "Mr. Shreyas B S",
+                  "qualification": "M.Tech",
+                  "specialization": "Computer Science Engineering"
+                },
+                {
+                  "name": "Mr. Jellin Jerald",
+                  "qualification": "M.Tech",
+                  "specialization": "Computer Science Engineering"
+                },
+                {
+                  "name": "Ms. Hitaishi K V",
+                  "qualification": "M.Tech",
+                  "specialization": "Computer Science Engineering"
+                },
+                {
+                  "name": "Ms. Naveena S R",
+                  "qualification": "M.Tech",
+                  "specialization": "Computer Science Engineering"
+                },
+                {
+                  "name": "Ms. Asha Latha C R",
+                  "qualification": "M.Tech",
+                  "specialization": "Big Data Cloud Computing"
+                }
+              ]
+            },
+            "electronics_communication_engineering": {
+              "total_faculty": "18-20",
+              "phd_holders": "3-4",
+              "research_faculty": [
+                {
+                  "name": "Chaithra S",
+                  "designation": "Assistant Professor",
+                  "department": "ECE"
+                },
+                {
+                  "name": "Girish H",
+                  "designation": "Associate Professor",
+                  "department": "ECE"
+                },
+                {
+                  "name": "Harshavardhana",
+                  "designation": "Assistant Professor",
+                  "department": "ECE"
+                },
+                {
+                  "name": "Cyril Prasanna Raj P",
+                  "designation": "Professor",
+                  "department": "ECE"
+                }
+              ],
+              "regular_faculty": [
+                {
+                  "name": "Dr. Girish H",
+                  "qualification": "Ph.D.",
+                  "specialization": "VLSI Design and Embedded Systems"
+                },
+                {
+                  "name": "Mr. Syed Hayath",
+                  "qualification": "M.Tech",
+                  "specialization": "Electronics"
+                },
+                {
+                  "name": "Dr. Shiva Panchakshari T.G",
+                  "qualification": "M.Tech",
+                  "specialization": "Digital Communications"
+                }
+              ]
+            },
+            "electrical_electronics_engineering": {
+              "total_faculty": "18-20",
+              "phd_holders": "3-4",
+              "research_faculty": [
+                {
+                  "name": "K P Shivamurthy",
+                  "designation": "Associate Professor",
+                  "department": "EEE"
+                }
+              ]
+            },
+            "mechanical_engineering": {
+              "total_faculty": "18-20",
+              "phd_holders": "3-4",
+              "head_of_rd": {
+                "name": "Prof. Shankar Sanjeevi",
+                "designation": "Professor and Head (R & D) Mechanical Engineering",
+                "experience": "34 years teaching, 15 years administrative, 10 years research",
+                "education": [
+                  "BE from Coimbatore Institute of Technology (1981-1985)",
+                  "ME in Production Engineering from PSG College of Technology (1988-1990)",
+                  "MBA in Marketing from IGNOU (1991-1995)",
+                  "Ph.D. in Mechanical Engineering from JNTUH (2008-2015)"
+                ],
+                "specializations": [
+                  "Manufacturing Technology",
+                  "Advanced Manufacturing",
+                  "Materials Technology"
+                ]
+              },
+              "research_faculty": [
+                {
+                  "name": "Sagar K G",
+                  "designation": "Assistant Professor",
+                  "department": "ME"
+                },
+                {
+                  "name": "Karthik R",
+                  "designation": "Associate Professor",
+                  "department": "ME"
+                },
+                {
+                  "name": "Bharath L",
+                  "designation": "Associate Professor",
+                  "department": "ME"
+                }
+              ]
+            },
+            "civil_engineering": {
+              "total_faculty": "18-20",
+              "phd_holders": "3-4",
+              "head_of_department": {
+                "name": "Dr. Shankar B.S",
+                "designation": "Head of the Department",
+                "department": "CE"
+              },
+              "regular_faculty": [
+                {
+                  "name": "Nagendra N",
+                  "designation": "Associate Professor",
+                  "department": "CE"
+                },
+                {
+                  "name": "Mr. Vinay Kumar S",
+                  "qualification": "M.Tech",
+                  "specialization": "Structural Engineering"
+                }
+              ]
+            },
+            "master_of_computer_applications": {
+              "head_of_department": {
+                "name": "Dr. Arunadevi M",
+                "designation": "Head of the Department",
+                "department": "MCA"
+              },
+              "regular_faculty": [
+                {
+                  "name": "Mr. Sunil Kumar",
+                  "qualification": "M.Tech",
+                  "specialization": "Software Engineering",
+                  "experience": "4 years"
+                }
+              ]
+            },
+            "master_of_business_administration": {
+              "regular_faculty": [
+                {
+                  "name": "Sushma B",
+                  "designation": "Associate Professor",
+                  "department": "MBA"
+                },
+                {
+                  "name": "Chikkegowda K G",
+                  "designation": "Associate Professor",
+                  "department": "MBA"
+                }
+              ]
+            },
+            "basic_sciences": {
+              "departments": {
+                "physics": [
+                  {
+                    "name": "Dr. Shiva Prakash M.C.",
+                    "qualification": "M.Sc., Ph.D.",
+                    "designation": "Associate Professor"
+                  },
+                  {
+                    "name": "Mrs. Kavyashree D.",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mr. Vageesh V.K.",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mrs. Suma K.C.",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mr. Nagaraju H.S.",
+                    "qualification": "M.Sc., B.Ed.",
+                    "designation": "Assistant Professor"
+                  }
+                ],
+                "chemistry": [
+                  {
+                    "name": "Dr. Umesh Laddi",
+                    "qualification": "M.Sc., Ph.D.",
+                    "designation": "Professor"
+                  },
+                  {
+                    "name": "Mr. Vinay K.",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mr. Venkatesh",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mr. S.R. Pratap",
+                    "qualification": "M.Sc., M.Phil.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mrs. Jyothi T.P.",
+                    "qualification": "M.Sc., M.Phil.",
+                    "designation": "Assistant Professor"
+                  }
+                ],
+                "mathematics": [
+                  {
+                    "name": "Dr. Pradeep C.R.",
+                    "qualification": "M.Sc., Ph.D.",
+                    "designation": "Professor"
+                  },
+                  {
+                    "name": "Dr. Shambhulingaiah K.S.",
+                    "qualification": "M.Sc., Ph.D.",
+                    "designation": "Professor & HOD"
+                  },
+                  {
+                    "name": "Mr. Prashanth Kumar S.",
+                    "qualification": "M.Sc., MCA, B.Ed.",
+                    "designation": "Associate Professor"
+                  },
+                  {
+                    "name": "Mr. G.S. Lokeswarappa",
+                    "qualification": "M.Sc.",
+                    "designation": "Associate Professor"
+                  },
+                  {
+                    "name": "Mrs. Sarayu Pradeep",
+                    "qualification": "M.Stat.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mrs. Rashmi. R",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mr. Chandrashekar. J",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mrs. Nagashree S.",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  },
+                  {
+                    "name": "Mr. Naveen Kumara N.",
+                    "qualification": "M.Sc.",
+                    "designation": "Assistant Professor"
+                  }
+                ],
+                "humanities": [
+                  {
+                    "name": "Mr. Vijaya Prakasha H. B",
+                    "qualification": "M.A., B.Ed.",
+                    "designation": "Lecturer"
+                  }
+                ]
+              }
+            }
+          },
+          "faculty_development_programs": {
+            "professional_development": [
+              "Regular seminars and workshops",
+              "International conferences participation",
+              "Faculty exchange programs",
+              "Industry collaboration programs",
+              "Research funding support"
+            ],
+            "teaching_methodologies": [
+              "Smart boards and digital tools",
+              "Online resources integration",
+              "Interactive learning platforms",
+              "Project-based learning",
+              "Industry-oriented training"
+            ]
+          }
+        },
+        "programs": {
+          "undergraduate": [
+            {
+              "program": "BE Computer Science & Engineering",
+              "duration": "4 years",
+              "fee_range": "5.00 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "specializations": [
+                "Core CSE",
+                "AI & ML",
+                "Data Science",
+                "IoT & Cyber Security with Blockchain"
+              ]
+            },
+            {
+              "program": "BE Information Science & Engineering",
+              "duration": "4 years",
+              "fee_range": "4.50 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ]
+            },
+            {
+              "program": "BE Electronics & Communication Engineering",
+              "duration": "4 years",
+              "fee_range": "3.00 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ]
+            },
+            {
+              "program": "BE Mechanical Engineering",
+              "duration": "4 years",
+              "fee_range": "1.50 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ]
+            },
+            {
+              "program": "BE Civil Engineering",
+              "duration": "4 years",
+              "fee_range": "1.50 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ]
+            },
+            {
+              "program": "BE Electrical & Electronics Engineering",
+              "duration": "4 years",
+              "fee_range": "1.50 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ]
+            },
+            {
+              "program": "BE Artificial Intelligence & Machine Learning",
+              "duration": "4 years",
+              "fee_range": "5.00 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ]
+            }
+          ],
+          "postgraduate": [
+            {
+              "program": "MBA",
+              "duration": "2 years",
+              "fee": "6 Lakhs",
+              "specializations": [
+                "Finance",
+                "Human Resources",
+                "Marketing"
+              ],
+              "entrance_exams": [
+                "MAT",
+                "CMAT",
+                "KMAT"
+              ],
+              "eligibility": "Graduation with 50% aggregate"
+            },
+            {
+              "program": "MCA",
+              "duration": "2 years",
+              "fee": "4.5 Lakhs",
+              "entrance_exams": [
+                "KMAT",
+                "Karnataka PGCET"
+              ],
+              "eligibility": "Graduation with 50% aggregate",
+              "hostel_fee": "2.6 Lakhs"
+            },
+            {
+              "program": "M.Tech Computer Science & Engineering",
+              "duration": "2 years",
+              "fee": "3 Lakhs",
+              "entrance_exams": [
+                "GATE",
+                "Karnataka PGCET"
+              ],
+              "eligibility": "BE/B.Tech with 50% aggregate"
+            },
+            {
+              "program": "M.Tech VLSI Design & Embedded Systems",
+              "duration": "2 years",
+              "fee": "3 Lakhs",
+              "entrance_exams": [
+                "GATE",
+                "Karnataka PGCET"
+              ],
+              "eligibility": "BE/B.Tech with 50% aggregate"
+            }
+          ]
+        },
+        "placements": {
+          "statistics_2024": {
+            "highest_international_package": "30 LPA",
+            "highest_domestic_package": "53.5 LPA",
+            "average_package": "7.2 LPA",
+            "placement_percentage": "100%",
+            "companies_participated": "200+",
+            "individual_offers": "1200+",
+            "multiple_offers": "790+",
+            "students_placed_ug": 557,
+            "students_placed_pg": 106,
+            "median_salary_ug": "7.20 LPA",
+            "median_salary_pg": "6.09 LPA"
+          },
+          "top_recruiters": [
+            "Amazon",
+            "TCS",
+            "Wipro",
+            "Infosys",
+            "Capgemini",
+            "IBM",
+            "Accenture",
+            "Cognizant",
+            "HCL",
+            "Adobe",
+            "Coforge",
+            "NTT Data",
+            "Mphasis",
+            "Samsung",
+            "Intel",
+            "Microsoft",
+            "Qualcomm",
+            "AMD",
+            "ICICI Prudential",
+            "Kotak",
+            "KPIT Technologies",
+            "Juspay",
+            "Zoho"
+          ],
+          "talent_transformation_hub": {
+            "vision": "Establish seamless interface among students, academic institutions, and corporate world",
+            "mission": [
+              "Foster robust relationships with corporate organizations",
+              "Groom students with industry trends awareness",
+              "Nurture resilience, leadership, and adaptability"
+            ],
+            "core_pillars": [
+              "Technical Skill Development",
+              "Industry Engagement",
+              "Non-Technical/Soft Skill Development"
+            ]
+          }
+        },
+        "leadership": {
+          "principal": {
+            "name": "Dr. G. Indumathi",
+            "email": "principal@cambridge.edu.in",
+            "phone": "+91-9880411116"
+          },
+          "heads_of_departments": {
+            "cse_hod": {
+              "name": "Dr. Shreekanth M Prabhu",
+              "designation": "Professor and Head",
+              "email": "hod.cse@cambridge.edu.in"
+            },
+            "ce_hod": {
+              "name": "Dr. Shankar B.S",
+              "designation": "Head of the Department"
+            },
+            "mca_hod": {
+              "name": "Dr. Arunadevi M",
+              "designation": "Head of the Department"
+            },
+            "mathematics_hod": {
+              "name": "Dr. Shambhulingaiah K.S.",
+              "designation": "Professor & HOD"
+            }
+          },
+          "other_officials": {
+            "admissions_head": {
+              "name": "Mr. Karthik",
+              "email": "admissions@cambridge.edu.in",
+              "phone": [
+                "+91-9731998888",
+                "+91-9880801188"
+              ]
+            },
+            "placement_director": {
+              "name": "Dr. G. Lakshminarayana",
+              "email": "director.tp@cambridge.edu.in",
+              "phone": "+91-9448047543"
+            },
+            "registrar": {
+              "name": "Mr. Ganesh",
+              "email": "registrar@cambridge.edu.in"
+            },
+            "mechanical_rd_head": {
+              "name": "Prof. Shankar Sanjeevi",
+              "designation": "Professor and Head (R & D) Mechanical Engineering"
+            }
+          }
+        },
+        "contact_information": {
+          "address": "Krishnarajapuram, Bengaluru - 560 036",
+          "general_email": "info@cambridge.edu.in",
+          "phone": [
+            "080-25618798",
+            "080-25618799"
+          ],
+          "feedback_channels": {
+            "student_feedback": "student-feedback@cambridge.edu.in",
+            "faculty_feedback": "faculty-feedback@cambridge.edu.in"
+          },
+          "social_media": {
+            "facebook": "Active",
+            "youtube": "Active",
+            "linkedin": "Active",
+            "instagram": "Active"
+          }
+        }
+      },
+      {
+        "campus_name": "CIT North Campus",
+        "institution_info": {
+          "name": "Cambridge Institute of Technology - North Campus (CITNC)",
+          "established": 2013,
+          "location": "Sy. no 73, Lingadheera Gollahalli, Kundana Hobli, Devanahalli, Bangalore, Karnataka",
+          "campus_area": "25 acres",
+          "affiliation": "Visvesvaraya Technological University (VTU)",
+          "type": "Private Engineering Institute",
+          "parent_trust": "Sharada Education Trust (established 2009)",
+          "proximity_to_airport": "15 minutes from Bangalore International Airport",
+          "aicte_approval": "Yes",
+          "karnataka_govt_recognition": "Yes"
+        },
+        "faculty_information": {
+          "total_faculty": 33,
+          "assistant_professors": 32,
+          "other_faculty": 1,
+          "average_experience": "10 years",
+          "qualification_standards": [
+            "All departments headed by Doctorates",
+            "Minimum PG degree for all staff",
+            "Most staff pursuing Doctorate degrees"
+          ],
+          "faculty_quality": "Highly qualified, supportive, and helpful faculty",
+          "leadership": {
+            "director": "Dr. K. Udaya Kumar",
+            "principal": "Dr. Sendamarai",
+            "founder_rotarians": [
+              "Mukund Ananda M.P.",
+              "Dr. K. Udaya Kumar"
+            ]
+          }
+        },
+        "programs": {
+          "undergraduate": [
+            {
+              "program": "BE Computer Science & Engineering",
+              "duration": "4 years",
+              "first_year_fee": "2.50 Lakhs",
+              "total_fee_range": "7.64 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "seats": 180
+            },
+            {
+              "program": "BE Computer Science & Engineering (Cyber Security)",
+              "duration": "4 years",
+              "first_year_fee": "2.00 Lakhs",
+              "total_fee_range": "1.83 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "seats": 60
+            },
+            {
+              "program": "BE Computer Science & Engineering (AI & ML)",
+              "duration": "4 years",
+              "first_year_fee": "2.25 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "seats": 60
+            },
+            {
+              "program": "BE Computer Science & Engineering (Data Science)",
+              "duration": "4 years",
+              "first_year_fee": "2.00 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "seats": 30
+            },
+            {
+              "program": "BE Electronics & Communication Engineering",
+              "duration": "4 years",
+              "first_year_fee": "1.50 Lakhs",
+              "total_fee_range": "7.64 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "seats": 60
+            },
+            {
+              "program": "BE Mechanical Engineering",
+              "duration": "4 years",
+              "first_year_fee": "1.00 Lakhs",
+              "total_fee_range": "7.64 Lakhs",
+              "eligibility": "10+2 with 45% (General), 40% (SC/ST/OBC)",
+              "entrance_exams": [
+                "KCET",
+                "COMEDK UGET"
+              ],
+              "seats": 60
+            }
+          ],
+          "total_intake": 360
+        },
+        "placements": {
+          "statistics_2024": {
+            "placement_percentage": "60%",
+            "highest_package": "54 LPA",
+            "lowest_package": "4 LPA",
+            "average_package": "7.2 LPA"
+          },
+          "top_recruiters": [
+            "Cognizant",
+            "Deloitte",
+            "Pyrox",
+            "TCS",
+            "Capgemini",
+            "Sasken",
+            "Schindler Electronics"
+          ],
+          "job_roles": [
+            "Software Developer",
+            "Android Developer",
+            "Data Analyst"
+          ]
+        }
+      }
+    ]
+  }
+}

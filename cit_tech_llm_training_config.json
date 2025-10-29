@@ -1,0 +1,72 @@
+{
+  "model_architecture": {
+    "name": "CIT-Tech-LLM-7B",
+    "type": "Decoder-only Transformer",
+    "parameters": 6852050944,
+    "layers": 32,
+    "hidden_size": 4096,
+    "attention_heads": 32,
+    "vocabulary_size": 50000
+  },
+  "training_setup": {
+    "hardware_requirements": {
+      "gpus_needed": 1,
+      "gpu_type": "NVIDIA A100 80GB",
+      "memory_per_gpu": "80GB",
+      "total_gpu_memory": "80GB",
+      "interconnect": "NVLink/InfiniBand",
+      "storage": "50TB NVMe SSD"
+    },
+    "training_parameters": {
+      "learning_rate": 0.0001,
+      "batch_size": 8,
+      "gradient_accumulation": 16,
+      "optimizer": "AdamW",
+      "weight_decay": 0.1,
+      "gradient_clipping": 1.0,
+      "warmup_steps": 2000,
+      "max_steps": 100000,
+      "lr_schedule": "cosine_annealing"
+    },
+    "data_configuration": {
+      "training_tokens": 84400,
+      "sequences_per_batch": 8,
+      "max_sequence_length": 4096,
+      "data_format": "conversational",
+      "special_tokens": [
+        "<|user|>",
+        "<|assistant|>",
+        "<|endoftext|>"
+      ]
+    }
+  },
+  "training_estimates": {
+    "training_time_hours": 0.035166666666666666,
+    "training_time_days": 0.0014652777777777778,
+    "estimated_cost_usd": 0.1055,
+    "tokens_to_process": 253200,
+    "throughput_tokens_per_second": 2000
+  },
+  "institutional_specialization": {
+    "domain": "Engineering Education",
+    "institution": "Cambridge Institute of Technology",
+    "knowledge_areas": [
+      "Admissions and enrollment procedures",
+      "Academic programs and curriculum",
+      "Faculty and research information",
+      "Campus facilities and infrastructure",
+      "Student services and support",
+      "Placement and career guidance",
+      "Events and cultural activities",
+      "Industry partnerships and collaborations"
+    ],
+    "conversation_types": [
+      "Admission inquiries",
+      "Program information requests",
+      "Facility and infrastructure questions",
+      "Placement and career guidance",
+      "Research and project discussions",
+      "Campus life and activities"
+    ]
+  }
+}

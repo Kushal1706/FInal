@@ -1,0 +1,291 @@
+[
+  {
+    "input":"What are the admission requirements for CIT-Tech?",
+    "output":"CIT-Tech admission requires 10+2 with 45% marks for general category and 40% for SC\/ST\/OBC. You need to qualify in KCET or COMEDK UGET entrance exams. The application fee is Rs. 1,600.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"How can I apply for admission to CIT-Tech?",
+    "output":"To apply: 1) Visit https:\/\/engg.cambridge.edu.in\/ 2) Click 'Apply Now' 3) Fill registration details 4) Complete application form 5) Upload documents 6) Pay Rs. 1,600 fee 7) Submit application",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What engineering programs does CIT-Tech offer?",
+    "output":"CIT-Tech offers BE programs in: Computer Science & Engineering (with AI\/ML, Data Science, IoT specializations), Information Science & Engineering, Electronics & Communication, Mechanical, Civil, Electrical & Electronics Engineering. All are 4-year programs.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What are the fee ranges for engineering programs?",
+    "output":"Engineering program fees range from 6-20 Lakhs depending on the specialization. AI\/ML costs 5.5 Lakhs, while premium programs like CSE can be higher.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Does CIT-Tech have management quota admissions?",
+    "output":"Yes, CIT-Tech offers management quota admissions for Karnataka, non-Karnataka, SAARC and foreign students. Selection is based on academic merit. Contact the Admissions Department for details.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What is the placement record of CIT-Tech?",
+    "output":"CIT-Tech has excellent placements with 100% placement assistance. In 2024: Highest package 53.5 LPA, Average 7.2 LPA, 200+ companies participated, 500+ individual offers made.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Which companies recruit from CIT-Tech?",
+    "output":"Top recruiters include Amazon, TCS, Wipro, Infosys, Capgemini, IBM, Accenture, Samsung, Intel, Microsoft, Qualcomm, AMD, Adobe, Cognizant, HCL, and many more.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What placement support does CIT-Tech provide?",
+    "output":"CIT-Tech provides career counseling, soft skills training, industry interactions, mock interviews, resume building, and placement training from 6th\/7th semester onwards.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What is the average salary package at CIT-Tech?",
+    "output":"The average salary package is 7.2 LPA with median salaries of 7.20 LPA for UG and 6.09 LPA for PG programs. Highest international package is 30 LPA.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What facilities does CIT-Tech campus have?",
+    "output":"CIT-Tech has a 16-acre campus with modern infrastructure including: 25,000 sq ft library with 29,976+ books, 1000-seat auditorium, smart classrooms, advanced labs, hostels, sports facilities, and Wi-Fi campus.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about hostel facilities at CIT-Tech",
+    "output":"CIT-Tech has separate hostels for boys (250 capacity) and girls (200 capacity) with facilities like Wi-Fi, hot water, washing machines, lifts, and 24\/7 security.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What sports facilities are available?",
+    "output":"Sports facilities include badminton, basketball, cricket ground, football, hockey, indoor gymnasium, swimming pool, table tennis, tennis court, volleyball, and running track.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What about library facilities?",
+    "output":"The library spans 25,000 sq ft with 29,976+ books, e-journals, digital resources, project reports, and dedicated study spaces. It's operational since 2007.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What research centers does CIT-Tech have?",
+    "output":"CIT-Tech has 6 research centers: Sir C.V.Raman Centre (CSE), C. Bose Centre (ECE), Abdul Kalam Centre (Mechanical), Roddam Narasimha Centre (Physics), C.N.R. Rao Centre (Chemistry), and Shakuntala Devi Centre (Mathematics).",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What advanced labs are available?",
+    "output":"Advanced labs include: Cyber Physical Systems, Data & Video Analytics, Robotics, Computational Mechanics, Blockchain, Cyber Security & Digital Forensics, Drone Technology, and Manufacturing Industrial IoT labs.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What are the research focus areas?",
+    "output":"Research areas include AI\/ML, IoT, Cyber Security, Robotics, VLSI Design, Renewable Energy, Data Analytics, Blockchain, Materials Science, and Applied Physics.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What events and festivals does CIT-Tech organize?",
+    "output":"Major events include: Chiguru (Annual Cultural Fest with 15,000+ visitors), Pinnacle (MBA Management Fest), Intuit (Technical Fest), and Science Champs (Science competition with NASA prize).",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about Chiguru festival",
+    "output":"Chiguru is CIT-Tech's flagship Annual Engineering Intercollegiate Cultural Fest in its 10th edition. It attracts 15,000+ visitors, 50+ colleges participate, features 56+ events and 100+ celebrity appearances.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What clubs and societies are there?",
+    "output":"CIT-Tech has numerous clubs including Coding Club, AI\/ML Society, Robotics Club, FIESTA (ISE), Embedded Bee (ECE), Cultural Club, Sports Club, and many departmental societies.",
+    "context":"CIT-Tech institutional information",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":null,
+    "output":null,
+    "context":"CIT-Tech comprehensive information",
+    "type":"multi_turn",
+    "conversation":[
+      {
+        "role":"user",
+        "content":"I want to know about CIT-Tech"
+      },
+      {
+        "role":"assistant",
+        "content":"CIT-Tech (Cambridge Institute of Technology) is a premier engineering institute established in 2007 in Bangalore. It's A+ NAAC accredited and affiliated with VTU. What specific information would you like to know?"
+      },
+      {
+        "role":"user",
+        "content":"What programs do they offer?"
+      },
+      {
+        "role":"assistant",
+        "content":"CIT-Tech offers comprehensive programs: BE in CSE (with AI\/ML, Data Science, IoT specializations), ISE, ECE, Mechanical, Civil, EEE. PG programs include MBA, MCA, and M.Tech. All engineering programs are 4-year duration with fees ranging 6-20 Lakhs."
+      },
+      {
+        "role":"user",
+        "content":"How are the placements?"
+      },
+      {
+        "role":"assistant",
+        "content":"Excellent! CIT-Tech has 100% placement assistance with impressive 2024 statistics: Highest package 53.5 LPA, Average 7.2 LPA, 200+ companies, 500+ offers. Top recruiters include Amazon, TCS, Wipro, Infosys, Samsung, Intel, Microsoft."
+      }
+    ]
+  },
+  {
+    "input":null,
+    "output":null,
+    "context":"CIT-Tech comprehensive information",
+    "type":"multi_turn",
+    "conversation":[
+      {
+        "role":"user",
+        "content":"Tell me about admission process"
+      },
+      {
+        "role":"assistant",
+        "content":"CIT-Tech admission requires 10+2 with 45% (General) or 40% (SC\/ST\/OBC). You need KCET\/COMEDK scores. Apply online at https:\/\/engg.cambridge.edu.in\/ with Rs. 1,600 fee. Management quota is also available."
+      },
+      {
+        "role":"user",
+        "content":"What documents are needed?"
+      },
+      {
+        "role":"assistant",
+        "content":"Required documents: 10th & 12th marks cards, KCET\/COMEDK scorecard, transfer certificate, conduct certificate, caste certificate (if applicable), income certificate, and passport photos."
+      },
+      {
+        "role":"user",
+        "content":"What about campus facilities?"
+      },
+      {
+        "role":"assistant",
+        "content":"CIT-Tech has a beautiful 16-acre campus with: 25,000 sq ft library (29,976+ books), 1000-seat auditorium, smart classrooms, advanced labs, separate hostels for boys\/girls, complete sports facilities, and Wi-Fi throughout campus."
+      }
+    ]
+  },
+  {
+    "input":"Tell me about BE Computer Science & Engineering at CIT-Tech",
+    "output":"BE Computer Science & Engineering is a 4 years program with fees ranging 6-20 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. Specializations available: Core CSE, AI & ML, Data Science, IoT & Cyber Security with Blockchain",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about BE Information Science & Engineering at CIT-Tech",
+    "output":"BE Information Science & Engineering is a 4 years program with fees ranging 6-20 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. ",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about BE Electronics & Communication Engineering at CIT-Tech",
+    "output":"BE Electronics & Communication Engineering is a 4 years program with fees ranging 6-20 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. ",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about BE Mechanical Engineering at CIT-Tech",
+    "output":"BE Mechanical Engineering is a 4 years program with fees ranging 6-20 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. ",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about BE Civil Engineering at CIT-Tech",
+    "output":"BE Civil Engineering is a 4 years program with fees ranging 6-20 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. ",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about BE Electrical & Electronics Engineering at CIT-Tech",
+    "output":"BE Electrical & Electronics Engineering is a 4 years program with fees ranging 6-20 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. ",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about BE Artificial Intelligence & Machine Learning at CIT-Tech",
+    "output":"BE Artificial Intelligence & Machine Learning is a 4 years program with fees ranging 5.5 Lakhs. Eligibility: 10+2 with 45% (General), 40% (SC\/ST\/OBC). Admission through KCET, COMEDK UGET. ",
+    "context":"Program information",
+    "type":"program_details",
+    "conversation":null
+  }
+  ,
+  {
+    "input":"What is the Cambridge Group of Institutions?",
+    "output":"Cambridge Group of Institutions is managed by Umesh Education Trust with 2 campuses in Karnataka, India. It spans four decades and has ~233 faculty across both campuses. Official site: https:\/\/www.cambridge.edu.in",
+    "context":"Group overview",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"How many campuses are there and where?",
+    "output":"There are two campuses: CIT Main Campus at K.R. Puram, Bengaluru (16 acres) and CIT North Campus at Devanahalli, Bengaluru (25 acres, ~15 minutes from the airport).",
+    "context":"Group campuses",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Give me a quick overview of CIT Main Campus",
+    "output":"CIT Main Campus (Cambridge Institute of Technology) is NAAC A+ accredited, VTU-affiliated, ISO 9001:2015, autonomous since 2023. All UG programs are NBA accredited. 2024 placements: Highest domestic 53.5 LPA, international 30 LPA, avg 7.2 LPA, 200+ companies, 1200+ offers, 100% assistance.",
+    "context":"CIT Main Campus overview",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Who are key contacts at CIT Main Campus?",
+    "output":"Principal: Dr. G. Indumathi (principal@cambridge.edu.in, +91-9880411116). Admissions: Mr. Karthik (admissions@cambridge.edu.in, +91-9731998888, +91-9880801188). Placement Director: Dr. G. Lakshminarayana (director.tp@cambridge.edu.in, +91-9448047543).",
+    "context":"CIT Main Campus contacts",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"Tell me about CIT North Campus",
+    "output":"CIT North Campus (CITNC) was established in 2013, VTU-affiliated, with a 25-acre campus at Devanahalli. 2024 placements: ~60% with highest 54 LPA, average 7.2 LPA. Top recruiters include Cognizant, Deloitte, TCS, Sasken, Schindler Electronics.",
+    "context":"CIT North Campus overview",
+    "type":"qa_pair",
+    "conversation":null
+  },
+  {
+    "input":"What UG programs are offered at CIT North Campus?",
+    "output":"UG programs: BE CSE (180 seats), CSE (Cyber Security) 60, CSE (AI & ML) 60, CSE (Data Science) 30, ECE 60, Mechanical 60. KCET\/COMEDK eligibility with 45% (General) or 40% (SC\/ST\/OBC).",
+    "context":"CIT North Campus programs",
+    "type":"program_details",
+    "conversation":null
+  }
+]
